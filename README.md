@@ -17,38 +17,50 @@
 
 ---
 
-## 👩‍💻 About Me
+## 💡 Professional Summary
 
-I'm Myo MarLar, a Frontend Developer passionate about creating modern and engaging web applications.
-
-- 💻 Focused on Frontend Development.
-- ⚛️ Working with React.js and Next.js.
-- 🎨 Interested in clean UI/UX and responsive web design.
-- 🚀 Building practical projects and improving my development skills.
-- 🌱 Continuously learning modern web technologies.
-- 🌍 Interested in international and remote opportunities.
+- 🔭 **Currently Building:** Modern web applications, interactive wedding websites, responsive dashboards, and user-friendly frontend experiences.
+- 🌱 **Continuous Learning:** Improving expertise in React.js, Next.js, TypeScript, modern JavaScript, and reusable component-based architecture.
+- 🎨 **UI & UX Development:** Creating clean, responsive, and visually appealing interfaces with Tailwind CSS and Bootstrap.
+- 🤖 **AI-Assisted Development:** Exploring AI-powered development tools to improve coding productivity, debugging, and problem-solving.
+- 🚀 **Project Experience:** Developing personal and collaborative projects, including wedding websites, business directories, dashboards, and coffee shop websites.
+- 🎯 **Career Objective:** To grow as a professional Frontend Developer and build high-quality web applications for international and remote opportunities.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Arsenal
 
-**Frontend Development**
+### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" alt="Frontend Skills"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs)" alt="HTML, CSS, JavaScript, TypeScript, React and Next.js"/> \</p>
 
-**Styling & UI**
+### Styling & UI Frameworks
 
-<p>
-  <img src="https://skillicons.dev/icons?i=bootstrap,tailwind" alt="Styling Skills"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=bootstrap,tailwind](https://skillicons.dev/icons?i=bootstrap,tailwind)" alt="Bootstrap and Tailwind CSS"/> \</p>
 
-**Tools & Deployment**
+### Tools & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" alt="Development Tools"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)" alt="Git, GitHub, VS Code, Vercel and Netlify"/> \</p>
+
+### Development Practices
+
+- Responsive Web Design
+- Component-Based Development
+- Frontend Integration
+- Version Control with Git & GitHub
+- Website Deployment
+- Collaborative Development
+
+---
+
+## 🚀 Areas of Interest
+
+- React.js & Next.js Development
+- Modern Frontend Architecture
+- UI/UX Design Implementation
+- Full-Stack Web Development
+- AI-Assisted Software Development
+- International Remote Opportunities
 
 ---
 
