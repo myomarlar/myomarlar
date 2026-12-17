@@ -1,30 +1,65 @@
+# Hi 👋, I'm Myo MarLar 
 
-<h1 align="center">Hi, I'm Myo MarLar👋</h1>
+### 💻 Frontend Developer | React.js & Next.js
 
-<h3 align="center">Frontend Developer | React.js & Next.js</h3>
+Passionate Frontend Developer focused on building modern, responsive, and user-friendly web applications. Experienced in creating website interfaces, interactive components, and responsive layouts using **HTML, CSS, JavaScript, React.js, Next.js, and TypeScript**. Interested in clean UI/UX design, modern frontend technologies, and developing practical web solutions.
 
-<p align="center">
-  Building modern, responsive and user-friendly web experiences.
-</p>
+---
 
-<p align="center">
-  <a href="https://github.com/myomarlar">
-    <img src="https://img.shields.io/badge/GitHub-myomarlar-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Frontend%20Development-blue?style=for-the-badge" alt="Frontend Development"/>
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-success?style=for-the-badge" alt="Open to Opportunities"/>
-</p>
+### 🌐 Digital Presence
+
+\<p align="left">   \<a href="[https://github.com/myomarlar](https://github.com/myomarlar)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/myomarlardev/](https://www.linkedin.com/in/myomarlardev/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://dashboard-theme-lemon.vercel.app/](https://dashboard-theme-lemon.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>   \</a> \</p>
 
 ---
 
 ## 💡 Professional Summary
 
-- 🔭 **Currently Building:** Modern web applications, interactive wedding websites, responsive dashboards, and user-friendly frontend experiences.
-- 🌱 **Continuous Learning:** Improving expertise in React.js, Next.js, TypeScript, modern JavaScript, and reusable component-based architecture.
-- 🎨 **UI & UX Development:** Creating clean, responsive, and visually appealing interfaces with Tailwind CSS and Bootstrap.
-- 🤖 **AI-Assisted Development:** Exploring AI-powered development tools to improve coding productivity, debugging, and problem-solving.
-- 🚀 **Project Experience:** Developing personal and collaborative projects, including wedding websites, business directories, dashboards, and coffee shop websites.
-- 🎯 **Career Objective:** To grow as a professional Frontend Developer and build high-quality web applications for international and remote opportunities.
+- ⚛️ **Frontend Development:** Building responsive and interactive web applications.
+- 🎨 **UI Development:** Transforming designs into functional and attractive interfaces.
+- 🚀 **Project Development:** Creating personal and collaborative web projects.
+- 🤖 **AI-Assisted Development:** Using AI tools to support coding, debugging, and productivity.
+- 🌱 **Continuous Learning:** Improving my React.js, Next.js, and TypeScript development skills.
+- 🎯 **Career Goal:** Growing as a professional Frontend Developer and exploring international remote opportunities.
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Frontend Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs)" alt="Frontend Technologies"/>
+\</p>
+
+**Styling & UI**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=bootstrap,tailwind](https://skillicons.dev/icons?i=bootstrap,tailwind)" alt="Styling Tools"/>
+\</p>
+
+**Tools & Deployment**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)" alt="Development Tools"/>
+\</p>
+
+---
+
+### 🚀 Featured Projects
+
+- 💍 **Lwin & Myo Wedding Website**
+- 💒 **Wedding Invitation Website**
+- ☕ **Coffee Shop Website**
+- 📊 **Dashboard Theme**
+- 🏢 **Business Directory**
+- 💻 **Geeks Project**
+- ☕ **CoffeeStyle**
+
+---
+
+\<p align="center">
+&#x20; \<i>Always learning, building, and creating. Let's connect and build something amazing! 🚀\</i>
+\</p>
 
 ---
 
