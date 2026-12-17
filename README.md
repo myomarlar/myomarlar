@@ -8,7 +8,17 @@ Passionate Frontend Developer focused on building modern, responsive, and user-f
 
 ### 🌐 Digital Presence
 
-\<p align="left">   \<a href="[https://github.com/myomarlar](https://github.com/myomarlar)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/myomarlardev/](https://www.linkedin.com/in/myomarlardev/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://dashboard-theme-lemon.vercel.app/](https://dashboard-theme-lemon.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/myomarlar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/myomarlardev/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://dashboard-theme-lemon.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
