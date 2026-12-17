@@ -23,29 +23,30 @@ Passionate Frontend Developer focused on building modern, responsive, and user-f
 
 ---
 
-### 🛠️ Technologies & Tools
 
-**Frontend Development**
+## 🛠️ Technologies & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs)" alt="Frontend Technologies"/>
-\</p>
+### 💻 Frontend Development
 
-**Styling & UI**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" alt="HTML, CSS, JavaScript, TypeScript, React and Next.js" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=bootstrap,tailwind](https://skillicons.dev/icons?i=bootstrap,tailwind)" alt="Styling Tools"/>
-\</p>
+### 🎨 Styling & UI Frameworks
 
-**Tools & Deployment**
+<p>
+  <img src="https://skillicons.dev/icons?i=bootstrap,tailwind" alt="Bootstrap and Tailwind CSS" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)" alt="Development Tools"/>
-\</p>
+### ⚙️ Tools & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" alt="Git, GitHub, VS Code, Vercel and Netlify" />
+</p>
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
 - 💍 **Lwin & Myo Wedding Website**
 - 💒 **Wedding Invitation Website**
@@ -54,28 +55,14 @@ Passionate Frontend Developer focused on building modern, responsive, and user-f
 - 🏢 **Business Directory**
 - 💻 **Geeks Project**
 - ☕ **CoffeeStyle**
+- 🌐 **Grandium**
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning, building, and creating. Let's connect and build something amazing! 🚀\</i>
-\</p>
+<p align="center">
+  <i>Always learning, building, and creating. Let's connect and build something amazing! 🚀</i>
+</p>
 
----
-
-## 🛠️ Technical Arsenal
-
-### Frontend Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs)" alt="HTML, CSS, JavaScript, TypeScript, React and Next.js"/> \</p>
-
-### Styling & UI Frameworks
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=bootstrap,tailwind](https://skillicons.dev/icons?i=bootstrap,tailwind)" alt="Bootstrap and Tailwind CSS"/> \</p>
-
-### Tools & Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)" alt="Git, GitHub, VS Code, Vercel and Netlify"/> \</p>
 
 ### Development Practices
 
