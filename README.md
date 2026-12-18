@@ -15,7 +15,7 @@ Passionate Frontend Developer focused on building modern, responsive, and user-f
   <a href="https://www.linkedin.com/in/myomarlardev/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://dashboard-theme-lemon.vercel.app/">
+  <a href="https://myomarlarportfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
